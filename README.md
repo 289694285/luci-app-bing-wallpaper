@@ -7,7 +7,7 @@
 
 ## 界面预览
 
-![必应壁纸 LuCI 界面](docs/screenshot-bing-wallpaper.jpg)
+![必应壁纸 LuCI 界面](screenshot-bing-wallpaper.jpg)
 
 ## 功能
 
